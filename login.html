@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido a Notas Mágicas</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="login-container">
+        <h1>Notas Mágicas <i class="fa-solid fa-wand-magic-sparkles"></i></h1>
+        <p>Organiza tu vida, un pensamiento a la vez.</p>
+
+        <!-- Formulario de Inicio de Sesión (Visible por defecto) -->
+        <form id="login-form">
+            <h2>Iniciar Sesión</h2>
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="login-email" placeholder="Correo Electrónico" required>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="login-password" placeholder="Contraseña" required>
+            </div>
+            <button type="submit">Entrar</button>
+            <p class="toggle-form">
+                ¿No tienes cuenta? <a href="#" id="toggle-to-signup">Regístrate aquí</a>
+            </p>
+        </form>
+
+        <!-- Formulario de Registro (Oculto por defecto) -->
+        <form id="signup-form" class="hidden">
+            <h2>Crea tu Cuenta</h2>
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="signup-email" placeholder="Correo Electrónico" required>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="signup-password" placeholder="Crea una Contraseña" required>
+            </div>
+            <button type="submit">Registrarme</button>
+            <p class="toggle-form">
+                ¿Ya tienes cuenta? <a href="#" id="toggle-to-login">Inicia sesión</a>
+            </p>
+        </form>
+        
+        <p id="error-message" class="error-message"></p>
+    </div>
+
+    <!-- Contenedor para los mensajes temporales (toasts) -->
+    <div id="toast-container"></div>
+
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>

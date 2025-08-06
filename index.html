@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Notas</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <header>
+        <h1><i class="fa-solid fa-book-sparkles"></i> Mis Notas Mágicas</h1>
+        <button id="logout-button"><i class="fa-solid fa-right-from-bracket"></i> Cerrar Sesión</button>
+    </header>
+    
+    <main class="container">
+        <section class="new-note-section">
+            <h2>Crear nueva nota</h2>
+            <form id="note-form">
+                <input type="text" id="note-title" placeholder="Título de la nota" required>
+                <textarea id="note-content" placeholder="Escribe tu nota aquí..." required></textarea>
+                <div class="note-options">
+                    <select id="note-category" required>
+                        <option value="" disabled selected>Elige una categoría</option>
+                        <option value="Personal">Personal <i class="fa-solid fa-user"></i></option>
+                        <option value="Trabajo">Trabajo <i class="fa-solid fa-briefcase"></i></option>
+                        <option value="Estudio">Estudio <i class="fa-solid fa-graduation-cap"></i></option>
+                        <option value="Cumpleaños">Cumpleaños <i class="fa-solid fa-cake-candles"></i></option>
+                    </select>
+                    <input type="date" id="note-due-date">
+                </div>
+                <button type="submit">Guardar Nota</button>
+            </form>
+        </section>
+
+        <section class="notes-display-section">
+            <h2>Mis Notas</h2>
+            <div id="notes-container">
+                <!-- Las notas se cargarán aquí dinámicamente -->
+            </div>
+        </section>
+    </main>
+
+    <div id="toast-container"></div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
